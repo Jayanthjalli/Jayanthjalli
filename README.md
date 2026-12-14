@@ -90,5 +90,5 @@ I believe in continuous learning, consistent coding, and turning ideas into prac
 ### 🤝 Let's Connect
 
 - **GitHub:** [Jayanthjalli](https://github.com/Jayanthjalli)
-- **LinkedIn:** ([LinkedIn]https://www.linkedin.com/in/jayanth-jalli-667084336/)
+- **LinkedIn:** https://www.linkedin.com/in/jayanth-jalli-667084336/
 - **Email:** jayanthkumarjalli@gmail.com
